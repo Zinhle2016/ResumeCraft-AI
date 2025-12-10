@@ -1,0 +1,5 @@
+{
+  "name": "ResumeCraft AI",
+  "description": "An intelligent resume builder that uses Gemini AI to generate professional summaries and polish work experience descriptions.",
+  "requestFramePermissions": []
+}
